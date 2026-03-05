@@ -1,0 +1,5 @@
+def show_menu():
+    print("Bienvenido a la maquina de cafe")
+    print("1. Pedir un café")
+    print("2. Ver el historial de pedidos")
+    print("3. Salir")
